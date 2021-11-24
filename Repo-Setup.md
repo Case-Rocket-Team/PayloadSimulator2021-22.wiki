@@ -2,7 +2,8 @@
 Make sure you have the following software tools installed: 
 1. Python 
 2. Git
-3. Pip 
+3. Pip
+4. VScode / Pycharm
 
 ## Cloning Repo
 1. Run: `git clone https://github.com/Case-Rocket-Team/PayloadSimulator2021-22.git`
