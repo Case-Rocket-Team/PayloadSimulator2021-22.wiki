@@ -6,7 +6,7 @@ Make sure you have the following software tools installed:
 4. VSCode / Pycharm
 
 ## Cloning Repo
-1. Run: `git clone https://github.com/Case-Rocket-Team/PayloadSimulator2021-22.git`
+Run: `git clone https://github.com/Case-Rocket-Team/PayloadSimulator2021-22.git`
 
 ## Setting up a virtual environment
 This wrapper is super useful. 2 out of 3 Bens agree.
