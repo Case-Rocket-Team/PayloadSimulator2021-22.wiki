@@ -17,4 +17,4 @@ Run: `Run pip install virtualenvwrapper-win`
 Run `Run pip install virtualenvwrapper.` Then follow the instructions under the section "Shell Startup File" found here: https://virtualenvwrapper.readthedocs.io/en/latest/install.html#shell-startup-file
 
 ### Install Dependencies 
-Run: `pip install -r /path/to/requirements.txt`
+Run: `pip install -r requirements.txt`
